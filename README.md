@@ -1,22 +1,17 @@
-<div align="center">
-
-# 👋 Olá Pessoal, eu sou [SEU NOME]
+# Olá Mundo!
 
 **Tech Manager | Delivery Manager | Gestão de Times de Tecnologia | Gestão de Projetos Ágeis | Transformação Digital | AI Engineer**
 
 *Projetos, conhecimento e tecnologia com propósito.*
 
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/francobulich/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francobulich/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fbulich@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://seusite.com)
-
-</div>
 
 ---
 
 ## 🧑‍💻 Sobre mim
 
-+ 25 anos de experiência em Tecnologia da Informação, atuando na Gestão de Pessoas, Gestão de Projetos, Delivery e desenvolvimento de software em projetos para empresas dos segmentos financeiro, fintech, bancário, telecomunicações, educação, serviços e tecnologia, unindo produto, tecnologia e agilidade.
+Eu sou o Franco, tenho mais de 25 anos de experiência em Tecnologia da Informação, atuando na Gestão de Pessoas, Gestão de Projetos, Delivery e desenvolvimento de software em projetos para empresas dos segmentos financeiro, fintech, bancário, telecomunicações, educação, serviços e tecnologia, unindo produto, tecnologia e agilidade.
 
 Ao longo da minha trajetória, liderei squads multidisciplinares, acompanhando todo o ciclo de desenvolvimento de produtos, desde o discovery até o delivery, com foco na evolução e sustentação de sistemas, gestão de stakeholders, priorização de backlog, levantamento de requisitos, definição de estratégias técnicas e acompanhamento de indicadores de desempenho (KPIs).
 
@@ -32,13 +27,13 @@ Principais entregas:
 
 ## 🛠️ Tecnologias e Ferramentas
 
-
 | Grupo | Tecnologias |
 |-------|-------------|
-| Linguagens | .Net, JavaScript, Python, PHP |
+| Linguagens | VB.Net, C#, .Net, JavaScript, Python, PHP |
 | Front-end | React, Vite, Next.js, HTML5, CSS3, Tailwind |
 | Banco de Dados | SQL Server, Postgree, MongoBD |
 | IA e Automação | ChatGPT, Codex, Claude Code, Github Copilot, LangChain |
+| Ferramentas | Figma e FigJam, Miro, Microsoft Projet, Libre Project, Azure DevOps, Clic-UP, VSCode, Github, SQL Server Management, pgAdmin, SoapUI |
 
 ---
 
@@ -46,7 +41,7 @@ Principais entregas:
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [**Biblioteca para o Gerenciador de Fluxos **](https://github.com/fbulich/library-flow-manager) | Uma biblioteca de conhecimento para seu agente te apoiar a encontrar e resolver problemas dentro do seu fluxo de trabalho| `IA` `Markdown` |
+| [Biblioteca para o Gerenciador de Fluxos](https://github.com/fbulich/library-flow-manager) | Uma biblioteca de conhecimento para seu agente te apoiar a encontrar e resolver problemas dentro do seu fluxo de trabalho| `IA` `Markdown` |
 
 ---
 
@@ -60,14 +55,10 @@ Principais entregas:
 
 ## 📊 Estatísticas do GitHub
 
-<div align="center">
-
 ![Estatísticas](https://github-readme-stats.vercel.app/api?username=fbulich&show_icons=true&theme=tokyonight&hide_border=true)
 ![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=fbulich&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Streak](https://streak-stats.demolab.com/?user=fbulich&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
@@ -76,11 +67,7 @@ Principais entregas:
 Estou aberto a **colaborações, projetos e oportunidades** na área de tecnologia.
 
 📫 **Email:** fbulich@gmail.com
-💼 **LinkedIn:** [linkedin.com/in/SEU-LINKEDIN](https://linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/francobulich/))
-
-<div align="center">
+💼 **LinkedIn:** [linkedin.com/in/fbulich](https://www.linkedin.com/in/francobulich/)
 
 *"Tecnologia com propósito: construir soluções que realmente façam diferença."*
-
-</div>
 
