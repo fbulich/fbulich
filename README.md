@@ -41,6 +41,7 @@ Principais entregas:
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
+| [Harness de Desenvolvimento](https://github.com/fbulich/ai-development-harness)| Uma biblioteca de Skills para realizar uma ampla entrevista e gerar os artefatos para um agente desenvolver seus sistemas|
 | [Biblioteca para o Gerenciador de Fluxos](https://github.com/fbulich/library-flow-manager) | Uma biblioteca de conhecimento para seu agente te apoiar a encontrar e resolver problemas dentro do seu fluxo de trabalho| `IA` `Markdown` |
 
 ---
